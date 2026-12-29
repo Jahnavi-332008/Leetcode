@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Jahnavi-332008/Leetcode/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/Jahnavi-332008/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Jahnavi-332008/Leetcode/tree/master/0136-single-number) |
 ## Bit Manipulation
 |  |
@@ -23,4 +24,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Jahnavi-332008/Leetcode/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/Jahnavi-332008/Leetcode/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Jahnavi-332008/Leetcode/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
